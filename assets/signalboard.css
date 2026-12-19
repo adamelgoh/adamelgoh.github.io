@@ -1,0 +1,46 @@
+.spotlight .feature+.feature{margin-top:30px}
+.signal-feature .cashbrand,.signal-brand{color:#242530}
+.signal-feature .cashbrand .mark,.signal-brand .mark{margin-top:0;width:1.05em}
+.signal-feature .preview{background:linear-gradient(120deg,#fff0e7,#ffcfb2)}
+.signal-feature .preview:before,.signal-feature .preview:after{
+  background:repeating-radial-gradient(ellipse closest-side,transparent 0, transparent 13px,#e1794b42 14px,transparent 15px);
+  border:none;box-shadow:none;width:180%;height:185%;right:-110%;bottom:-117%
+}
+.signal-feature .preview:after{left:-113%;top:-122%}
+.signal-feature .preview img{box-shadow:0 20px 38px -12px #7a3c2233,0 3px 8px #40221c0f}
+.signal-feature .tags li{background:#fff1e9;color:#923d19}
+.signal-lab h3{font:600 .98rem/1.5 var(--sans)}
+.signal-lab .switch{background:#f4f2f4}
+.signal-lab .switch input:checked+span,.signal-lab output{color:#b83d14}
+#sales-lift{margin:7px 0 0;height:40px;width:100%;accent-color:#e35126;cursor:pointer}
+.sb-bars{border-top:1px solid var(--hair);padding-top:22px}
+.sb-row{margin-top:18px;display:grid;align-items:center;grid-template-columns:155px 1fr 104px;gap:16px}
+.sb-row>span{font-size:.98rem;font-weight:540}
+.sb-row>div{background:#f1f2f6;height:15px;border-radius:4px;overflow:hidden}
+.sb-row i{display:block;background:#fa693c;border-radius:4px;height:100%}
+.sb-row.texts i{background:#7386df}
+.sb-row strong{font-size:1.32rem;letter-spacing:-.03em;text-align:right;font-variant-numeric:tabular-nums}
+#result{margin-top:22px;background:#fff2eb;padding:15px 19px;color:#6c2d18;font-weight:550;border-radius:10px;font-size:1rem;line-height:1.5}
+#point-note,.takeaway .film-link{font-size:.93rem;line-height:1.6;margin-top:13px}
+#walkthrough{scroll-margin-top:110px}
+.sb-demo{display:block;margin-top:21px;aspect-ratio:4/3;width:100%;background:#20212b;object-fit:contain;border-radius:15px;box-shadow:0 6px 23px #1519320a}
+@media(max-width:775px){
+  .spotlight .feature+.feature{margin-top:22px}
+  .sb-row{grid-template-columns:133px 1fr 80px;gap:12px}
+  .sb-row strong{font-size:1.14rem}
+  .sb-row>span{font-size:.9rem}
+  .signal-lab .controls{gap:13px}
+}
+@media(max-width:540px){
+  .sb-row{grid-template-columns:1fr auto;gap:5px}
+  .sb-row>div{grid-column:1/-1;grid-row:2;height:10px}
+  .signal-lab .sliderhead,.signal-lab legend{font-size:.86rem}
+  .signal-lab output{font-size:1rem}
+  #result{padding:12px 14px;font-size:.95rem}
+  #point-note{font-size:.84rem}
+  .signal-lab .labhead h2{font-size:1.09rem}
+  .signal-lab .labhead{gap:9px}
+  .signal-lab .link{font-size:.9rem}
+}
+
+.casehead:has(.signal-brand) h1{text-wrap:balance}
